@@ -16,5 +16,5 @@ Flutter kullanılarak geliştirilmiş temel seviye bir teknoloji mağazası mobi
 ## Çalıştırma Adımları
 1. Depoyu bilgisayarınıza klonlayın:
    ```bash
-   git clone <GITHUB_REPO_LINKINIZ>
-   cd mini_katalog
+   git clone [https://github.com/rrmysb/minikatalog.git](https://github.com/rrmysb/minikatalog.git)
+   cd minikatalog
