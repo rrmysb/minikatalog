@@ -1,17 +1,20 @@
-# mini_katalog
+# TechStore - Mini Katalog Uygulaması
 
-A new Flutter project.
+Flutter kullanılarak geliştirilmiş temel seviye bir teknoloji mağazası mobil katalog uygulamasıdır. Kullanıcıların ürünleri kategori, marka ve fiyat aralığına göre filtreleyebildiği, fiyata göre sıralayabildiği, ürün detaylarını inceleyebildiği ve sepet simülasyonu gerçekleştirebildiği sade ve modern bir arayüz sunar.
 
-## Getting Started
+## Özellikler
+- **Keşfet ve Gelişmiş Filtreleme:** `GridView` yapısı ile ürün kartlarının listelenmesi; anlık arama, kategori sekmeleri (`Telefon`, `Televizyon`, `Aksesuar`), marka seçimi (`Apple`, `Samsung`, `LG`), fiyat aralığı filtreleme ve fiyata göre sıralama (`Düşükten Yükseğe` / `Yüksekten Düşüğe`).
+- **Ürün Detay Ekranı:** Named Routes ve Route Arguments ile taşınan ürün verilerinin, marka/kategori etiketlerinin ve ürün açıklamalarının görüntülenmesi.
+- **Sepet Simülasyonu:** Sepete ürün ekleme, adet güncelleme/çıkarma, dinamik toplam tutar (`€`) hesaplama ve demo sipariş tamamlama simülasyonu.
+- **Veri Yönetimi:** Yerel JSON (`assets/data/products.json`) kaynağından veri okuma ve model dönüşümü (`fromJson` / `toJson`).
 
-This project is a starting point for a Flutter application.
+## Kullanılan Flutter Sürümü
+- **Flutter:** 3.50.3 (Stable)
+- **Dart:** 3.14.3
+- **Kullanılan Paketler:** Yalnızca `package:flutter/material.dart` (ekstra üçüncü parti paket kullanılmamıştır).
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Çalıştırma Adımları
+1. Depoyu bilgisayarınıza klonlayın:
+   ```bash
+   git clone <GITHUB_REPO_LINKINIZ>
+   cd mini_katalog
