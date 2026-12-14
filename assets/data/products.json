@@ -1,0 +1,132 @@
+[
+  {
+    "id": 1,
+    "name": "Apple iPhone 18 Pro (256GB)",
+    "subtitle": "A20 Pro çip, titanyum tasarım.",
+    "description": "Apple Intelligence destekli yeni nesil A20 Pro işlemci, gelişmiş Pro kamera sistemi ve gün boyu süren pil ömrü.",
+    "price": 3449,
+    "category": "Telefon",
+    "brand": "Apple",
+    "image": "https://m.media-amazon.com/images/I/71WbAwLW7OL._AC_UL480_FMwebp_QL65_.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Apple iPhone 17 Pro Max (256GB)",
+    "subtitle": "6.9 inç Super Retina XDR ekran.",
+    "description": "5x optik zoom sunan Telefoto kamera, ProMotion 120Hz ekran teknolojisi ve dayanıklı havacılık sınıfı gövde.",
+    "price": 3049,
+    "category": "Telefon",
+    "brand": "Apple",
+    "image": "https://m.media-amazon.com/images/I/714TxWv1JYL._AC_UL480_FMwebp_QL65_.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Samsung Galaxy S26 Plus (256GB)",
+    "subtitle": "Galaxy AI ve Dynamic AMOLED 2X.",
+    "description": "Siyah renk seçeneği, 256GB depolama alanı, ultra akıcı 120Hz ekran ve gelişmiş gece çekimi özellikleri.",
+    "price": 1599,
+    "category": "Telefon",
+    "brand": "Samsung",
+    "image": "https://m.media-amazon.com/images/I/71vMsyTWbIL._AC_UL480_FMwebp_QL65_.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Samsung Galaxy A07s 4G",
+    "subtitle": "Geniş ekran ve uzun pil ömrü.",
+    "description": "Günlük kullanım için ideal performans, 5000 mAh batarya kapasitesi ve şık ergonomik tasarım.",
+    "price": 279,
+    "category": "Telefon",
+    "brand": "Samsung",
+    "image": "https://m.media-amazon.com/images/I/71sv+rRVhKL._AC_UL480_FMwebp_QL65_.jpg"
+  },
+  {
+    "id": 5,
+    "name": "LG OLED55C64LA 55\" 4K Smart TV",
+    "subtitle": "139 Ekran 4K UHD OLED Evo.",
+    "description": "Kendinden aydınlatmalı pikseller ile kusursuz siyahlar, Dolby Vision IQ ve dahili uydu alıcılı webOS akıllı TV deneyimi.",
+    "price": 2549,
+    "category": "Televizyon",
+    "brand": "LG",
+    "image": "https://m.media-amazon.com/images/I/51tol95cpuL._AC_UL480_FMwebp_QL65_.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Samsung 65\" MicroLED R85 TV",
+    "subtitle": "65 İnç Ultra Parlak MicroLED.",
+    "description": "Sinema kalitesinde kontrast, yapay zeka destekli görüntü iyileştirme ve çerçevesiz modern tasarım.",
+    "price": 2449,
+    "category": "Televizyon",
+    "brand": "Samsung",
+    "image": "https://m.media-amazon.com/images/I/91tYBn-4WeL._AC_UL480_FMwebp_QL65_.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Samsung 48\" OLED S90 TV",
+    "subtitle": "48 İnç 4K OLED Oyun & Sinema TV.",
+    "description": "Derin siyah tonları, yüksek yenileme hızı ve 3 boyutlu çevresel ses teknolojisi ile üst düzey izleme deneyimi.",
+    "price": 1999,
+    "category": "Televizyon",
+    "brand": "Samsung",
+    "image": "https://m.media-amazon.com/images/I/81Z9tf2yQWL._AC_SX300_SY300_QL70_ML2_.jpg"
+  },
+  {
+    "id": 8,
+    "name": "LG OLED55B65LA 55\" 4K Smart TV",
+    "subtitle": "Sihirli Kumanda & webOS26.",
+    "description": "55 inç (139 cm) 4K OLED panel, dahili uydu alıcısı ve Sihirli Kumanda ile sezgisel akıllı televizyon kontrolü.",
+    "price": 1899,
+    "category": "Televizyon",
+    "brand": "LG",
+    "image": "https://m.media-amazon.com/images/I/51RJW-jBaaL._AC_UL480_FMwebp_QL65_.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Samsung 55\" Crystal UHD U8000",
+    "subtitle": "4K Crystal İşlemci & HDR10+.",
+    "description": "Canlı renk paleti, ince AirSlim gövde tasarımı ve Smart Hub eğlence platformu ile 55 inç 4K LED TV.",
+    "price": 899,
+    "category": "Televizyon",
+    "brand": "Samsung",
+    "image": "https://m.media-amazon.com/images/I/71Qn2lMFhML._AC_SX522_.jpg"
+  },
+  {
+    "id": 10,
+    "name": "AirPods Max",
+    "subtitle": "Yüksek sadakatli stüdyo ses.",
+    "description": "Apple tasarımı dinamik sürücüler, aktif gürültü engelleme, şeffaf mod ve uzamsal ses deneyimi.",
+    "price": 549,
+    "category": "Aksesuar",
+    "brand": "Apple",
+    "image": "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/airpods-max-select-skyblue-202011?wid=400&hei=400&fmt=png-alpha"
+  },
+  {
+    "id": 11,
+    "name": "Samsung Galaxy Buds4 Pro",
+    "subtitle": "Hi-Fi 24-bit ses & Akıllı ANC.",
+    "description": "Gelişmiş uyarlanabilir aktif gürültü engelleme, çift amplifikatörlü hoparlör sistemi ve kristal netliğinde arama kalitesi.",
+    "price": 299,
+    "category": "Aksesuar",
+    "brand": "Samsung",
+    "image": "https://m.media-amazon.com/images/I/61pKUEr0cUL._AC_UL480_FMwebp_QL65_.jpg"
+  },
+  {
+    "id": 12,
+    "name": "AirPods Pro (2nd Gen)",
+    "subtitle": "Adaptif Ses ve MagSafe.",
+    "description": "2 kata kadar daha fazla aktif gürültü engelleme, adaptif şeffaflık ve kişiselleştirilmiş uzamsal ses.",
+    "price": 249,
+    "category": "Aksesuar",
+    "brand": "Apple",
+    "image": "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/MQD83?wid=400&hei=400&fmt=png-alpha"
+  },
+  {
+    "id": 13,
+    "name": "Samsung Galaxy Buds4",
+    "subtitle": "Ergonomik tasarım & Uzun pil.",
+    "description": "Gün boyu konforlu kullanım sunan açık tip tasarım, güçlü bas performansı ve hızlı Bluetooth bağlantısı.",
+    "price": 199,
+    "category": "Aksesuar",
+    "brand": "Samsung",
+    "image": "https://m.media-amazon.com/images/I/61Lhg5095IL._AC_UL480_FMwebp_QL65_.jpg"
+  }
+]
